@@ -1,0 +1,68 @@
+﻿Addendum to BpCD Community License 1.0
+Rust profile for BpCD 0.19.0 · package 1.101.0 for Windows x64
+Draft for review · revision 1
+Copyright (c) 2026 DMITRIY DJMUKHADZE
+
+1. Materials covered
+
+This addendum and the accompanying BpCD Community License 1.0
+(LICENSE.en.txt, Russian translation LICENSE.ru.txt) form the terms
+for the materials listed below. This addendum controls in case of a
+conflict concerning this package. Section 6 of the main license governs
+which language version controls.
+
+For the purposes of sections 1–6 of the main license as applied to this
+package, “Editor” means the BpCD author's add-on. It covers only those
+copyright-protected elements of the following files that the Licensor
+is entitled to license, to the extent of those rights.
+
+• Tools/Rust/README.md — instructions by the author of BpCD.
+• Tools/Rust/tool.json — profile description to the extent protected
+  by copyright.
+
+In the Tools repository these files are under Rust/. This addendum
+applies to the named release when expressly offered on these terms.
+It leaves prior grants intact. Other releases and add-ons require
+an express designation of their terms.
+
+The Licensor claims no exclusive rights under these terms to the profile
+format, field names, public facts or the idea of supporting Rust.
+An independently created compatible profile that does not copy protected
+parts of the add-on is not a Modified Edition.
+
+2. Use and paid distribution
+
+You may use the add-on for free in education, at work and for commercial
+projects. You may modify and distribute it free of charge under section 2.
+Include the main license and this addendum when sharing the add-on.
+Show recipients the terms and the resale royalty before download or purchase.
+
+For a Paid Offering of the add-on itself or a Modified Edition under
+section 4, the standard royalty is 10% of net sales attributable to those
+materials alone. Section 5 governs calculations and reporting. Allocate
+bundle receipts under those rules. Exclude amounts attributable to
+third-party components. When selling both the BpCD editor and the add-on,
+count each portion of revenue only once. A separate signed agreement may
+vary the rate as provided in section 4.
+
+3. Example and user projects
+
+Examples/Rust/Hello/Hello.rs is sample code provided for reuse under
+section 3. You may use and modify it in your own projects, including
+commercial projects, without BpCD royalties. Revenue from those projects
+is excluded. Including the example in your program does not by itself
+constitute distribution of the add-on.
+
+4. Third-party components
+
+Rust, Cargo, the standard library, GCC, GNU Binutils, LLVM, MinGW-w64
+components, their documentation and other third-party materials are
+governed by their respective licenses. These terms do not restrict rights
+under those licenses. The Licensor requires no payment, report or separate
+permission for exercising those rights. BpCD termination terms do not
+apply to those materials.
+
+For third-party information supplied with the package, see
+Tools/Rust/share/doc/, including README.txt, COPYING3, COPYING.RUNTIME,
+cargo/ and rust/. When redistributing, comply with the applicable terms
+of each component, including notice and corresponding source requirements.

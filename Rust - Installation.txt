@@ -1,0 +1,54 @@
+﻿BpCD 0.19.0  |  Rust  |  Windows x64  |  EN
+=============================================================================
+
+INSTALLING RUST IN BpCD
+
+The pack includes the Rust compiler and Cargo. You can run the sample without
+installing Rust separately on Windows or changing your PATH.
+
+1. Download the pack
+
+   Open the Tools for BpCD releases page
+   https://github.com/DmitriyDjmukhadze/Tools_For_BpCD/releases
+
+   Under Assets, choose BpCD-Rust-1.101.0-win-x64.zip.
+   The Source code archive contains repository files only, without the compiler.
+
+2. Extract the entire pack next to BpCD.exe
+
+   Find the folder you launch BpCD.exe from. Open the ZIP and copy both
+   Tools and Examples into that folder. Allow Windows to merge folders with
+   the same names. Back up any examples you have edited before replacing them.
+
+   If the app is in C:\BpCD, check for these files
+
+   C:\BpCD\BpCD.exe
+   C:\BpCD\Tools\Rust\tool.json
+   C:\BpCD\Tools\Rust\bin\rustc.exe
+   C:\BpCD\Tools\Rust\bin\cargo.exe
+   C:\BpCD\Examples\Rust\Hello\Hello.rs
+
+   If you see Tools\Tools\Rust, the pack is one level too deep. Go back to
+   the folder containing BpCD.exe and extract both folders from the ZIP there.
+
+3. Select Rust
+
+   Start BpCD. If the editor is already open, choose Tools → Language and engine.
+   Expand Install more tools and click Refresh.
+   Set Language to Rust, leave Engine set to None and click Continue.
+
+4. Check the installation
+
+   Press Ctrl + O and open Examples\Rust\Hello\Hello.rs.
+   Press F5. The console should print two lines
+
+   Hello from BpCD!
+   Several items
+
+   For a Cargo project, press Ctrl + Shift + O and open the folder containing
+   Cargo.toml. Some dependencies require internet access or extra tools.
+
+If Rust is missing from the list, check the Tools path under Install more tools.
+That folder should contain Rust\tool.json. If Rust appears but the build fails,
+check for rustc.exe and cargo.exe in Rust\bin. After making corrections, click
+Refresh, select Rust and reopen your file.

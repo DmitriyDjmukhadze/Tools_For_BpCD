@@ -1,0 +1,244 @@
+﻿BpCD Community License 1.0
+Blueprint Coding and Decomposition (BpCD) — 0.19.0
+Copyright (c) 2026 DMITRIY DJMUKHADZE
+
+In brief
+You may use BpCD for free, including at work. You may sell games, software
+and services made with it and owe no BpCD royalties on them. Selling BpCD itself or
+a modified edition carries a 10% royalty on net sales under sections 4–5.
+
+1. Scope
+
+"Licensor" means DMITRIY DJMUKHADZE. "You" means the individual or entity
+exercising the permissions granted here. "Editor" means the BpCD software
+and associated documentation that the Licensor owns or is entitled to
+license and expressly supplies under these terms, whether in binary form
+or, if supplied, in source form. This license does not promise source access.
+
+A "Modified Edition" is an adaptation that incorporates protected parts
+of the Editor, including a renamed, translated or embedded edition.
+Independent software is not a Modified Edition merely because it has
+similar features or uses a compatible file format.
+
+This license applies to BpCD version 0.19.0 and to subsequent versions
+that expressly adopt it.
+
+BpCD versions 0.18.0 and 0.18.1 remain under the MIT License. All rights
+previously granted under the MIT License remain in effect.
+
+The MIT License that applied to earlier versions does not automatically
+extend to new work, changes or additions released under this license
+starting with version 0.19.0.
+
+This license does not restrict independent use of material available under
+a separate license. Third-party software, libraries, toolchains, runtimes
+and assets retain their own terms. Nothing here limits rights you have
+by law without the Licensor's permission.
+
+Rights in the Editor
+
+This license grants permission to use the Editor and exercise the other
+rights expressly described here. Copyright and other intellectual property
+rights in the Editor remain with their respective owners. Obtaining a copy,
+paying for it or modifying it does not transfer those rights to you. You
+retain your rights in your original contributions and work under section 3.
+
+Acceptance
+
+After clear notice of these terms and a reasonable opportunity to read
+them, you accept the terms applicable to your use by choosing to exercise
+a right for which you need this license, such as installing, running,
+copying or modifying the Editor. If you disagree, do not exercise those
+permissions. Receiving a copy alone does not signify acceptance. Rights
+available independently of this license remain unaffected.
+
+No subscription is required. Using BpCD for paid work does not make you
+a seller. The royalty and reporting duties in sections 4 and 5 apply only
+when you make a Paid Offering as defined in section 4.
+
+2. Using and sharing the Editor
+
+Subject to these terms, the Licensor grants you a worldwide, non-exclusive,
+royalty-free license for the term of the applicable rights to install,
+run, copy, study and modify the Editor for personal, educational, internal
+business and professional use, including paid client work.
+
+You may share copies of the Editor and Modified Editions free of charge.
+Give recipients access to these terms and a clear notice of the resale
+royalty before download or transfer. Include this license and applicable
+copyright and third-party notices.
+Clearly label modifications and identify who made them. Pass on these
+permissions for the Licensor's material. Do not imply that your version
+is official or endorsed. No trademark rights are granted beyond truthful
+identification. Check the separate redistribution terms of any bundled
+components before sharing them.
+
+3. Your work and generated code
+
+You retain your rights to your work. You may create, license, sell,
+publish, host and otherwise monetize your games, apps, libraries, plugins
+and services on your own terms. No BpCD royalty, sales report, attribution,
+source disclosure or separate permission is required for this work.
+
+To the extent the Licensor owns rights in code emitted into your projects
+by BpCD, including helper routines for nodes, templates and sample code
+provided for reuse, the Licensor grants you a worldwide, perpetual,
+irrevocable, non-exclusive, royalty-free right to use, copy, modify,
+distribute, sublicense and sell that material in source or compiled form
+as part of your work. This grant survives termination of the Editor license.
+It does not cover distributing the Editor itself as part of your product.
+Third-party terms remain applicable.
+
+Fees for development, consulting, training or support are yours when
+customers are paying for those services and access to the Editor is not
+conditional on payment. A voluntary donation that unlocks no Editor rights
+or features is not a sale.
+
+4. Paid distribution or paid access — 10% standard royalty
+
+A "Paid Offering" means charging for the Editor or a Modified Edition,
+including selling copies, licenses, downloads, subscriptions, paid remote
+access to its editing features or including it as an editor in a paid
+product. A required payment counts even if called a donation. Selling
+only your work under section 3 is outside this definition.
+
+The Licensor offers a worldwide, non-exclusive license for the term of
+the applicable rights to reproduce, modify and distribute the Editor and
+Modified Editions for payment and provide paid access, on the conditions
+in sections 2 (notices and labeling), 4, 5 and 6. This includes use of
+marketplaces acting on your behalf. You remain responsible for accounting.
+Each recipient gets the free rights directly under this license. Present
+the license and prominently disclose the resale royalty before purchase
+or download. For remote access, display them before subscription.
+
+You accept the standard terms by choosing to exercise this permission
+after receiving reasonable notice of the terms and an opportunity to read
+them. This includes incorporating the Editor for paid distribution or
+making a Paid Offering. No signature or prior approval is required. If you
+do not agree, do not exercise these rights. Merely downloading BpCD, using
+it at work or creating a commercial project never triggers a royalty.
+
+A different rate or arrangement applies only if agreed in writing and
+signed by both parties. It overrides only the terms expressly identified
+for the offerings and dates specified. Negotiations alone change nothing.
+
+5. Calculation, reports and payment
+
+For each calendar quarter, pay 10% of net sales attributable to the Editor
+or Modified Edition. Begin with amounts actually paid by customers, including
+amounts a platform collects on your behalf. Count a sale only once. Deduct
+only the following documented amounts attributable to those receipts,
+without double counting and after any credits or reimbursements.
+
+  • Actual refunds and chargebacks.
+  • Sales tax, VAT or equivalent indirect taxes included in the price
+    and payable to the tax authority.
+  • Marketplace commissions and payment processing fees actually charged
+    for those transactions.
+
+Do not deduct general costs such as development, salaries or advertising.
+For a bundle, allocate receipts and shared deductions using the relative
+standalone selling prices of its components. Where these are unavailable,
+use a reasonable, documented allocation based on comparable market values.
+Exclude independent project revenue under section 3. A renamed or modified
+editor sold on its own counts in full.
+
+Example in GBP
+  Customer receipts                      1,200
+  Less VAT on retained sales                180
+  Less refunds                              120
+  Less platform and processing fees         100
+  Net sales                                 800
+  Royalty at 10%                             80
+
+Only sellers making Paid Offerings have the following duties.
+
+Within 14 days of first making a Paid Offering, request a private reporting
+channel and payment instructions from the Licensor via the project
+https://github.com/DmitriyDjmukhadze/BpCD
+Open an issue titled "BpCD distribution enquiry" or use the contact method
+listed there. Never post financial, personal or confidential details publicly.
+This notice is not a request for approval.
+
+Within 30 days after each calendar quarter with sales or adjustments, send
+a private statement and pay the balance. Identify the seller, version and
+channel. Show receipts, each deduction, bundle allocation and amount due by
+currency. Omit customer identities. Pay in the currency of receipt unless
+otherwise agreed in writing. Round the quarterly royalty to the nearest
+minor unit per currency. Account for later refunds in the following report.
+Carry credits forward. The Licensor returns any verified excess within
+30 days of final reconciliation when sales cease.
+
+If you requested instructions on time but lack a private channel or verified
+payment details, retain the report and reserve the amount. The affected
+obligation falls due on the later of its original deadline or 14 days after
+you receive the missing instructions. The royalty still accrues. Keep
+supporting records for three years after reporting and provide relevant
+redacted evidence privately on reasonable request, subject to applicable law.
+
+6. Breach, review, liability and governing law
+
+Notice and termination of rights
+
+In the event of a material breach, the Licensor gives you written notice
+identifying the term breached, the facts supporting that conclusion, how
+to remedy the breach and a confidential channel for your reply. You have
+30 days from receipt to remedy the breach or raise objections. The Licensor
+considers objections received within that period before making a decision.
+
+If a material breach remains uncured after that period, the Licensor may,
+by a separate written decision, terminate your rights under sections 2 and 4
+to an extent proportionate to the breach. The decision identifies the
+reasons, affected Editor versions, specific rights and review procedure.
+For example, if you fail to pay resale royalties, the Licensor may terminate
+your right to make a Paid Offering under section 4. Stop exercising the
+specified rights upon receipt of the decision.
+
+The decision applies only to you and only to versions covered by this
+license. Compliant recipients retain their rights. The decision does not
+affect rights under the MIT License or other independent licenses, your
+work or your rights under section 3. This license gives the Licensor no
+permission to track devices using hardware identifiers, remotely disable
+or remove the Editor, or alter or delete your files.
+
+Review and reinstatement
+
+You may request a review in writing through the channel in the notice.
+Identify the decision, explain your objections and include relevant
+information. If the channel is unavailable, request an alternative via
+the project page in section 5. Do not post case materials or personal
+information publicly.
+
+The Licensor gives a reasoned written response within 30 days of receiving
+your request. If further checks are needed, the Licensor explains why and
+provides a response date within that same period. The deadline may be
+extended once by up to 30 days. Silence does not mean rejection. For repeat
+requests without material new information, the Licensor may refer to the
+previous response. Material new information must be considered.
+
+If the Licensor finds an error, the Licensor promptly corrects or reverses
+the decision and confirms this in writing without charge or a separate
+agreement. Once a confirmed breach is remedied, the Licensor may reinstate
+rights in writing. The parties may also agree reinstatement terms in a
+document signed by both parties. This process does not limit statutory
+rights, including the right to go to court or to make a data protection
+complaint.
+
+Liability and governing law
+
+Section 3, accrued payment and reporting duties, related record-keeping
+duties and lawful remedies survive termination. The royalty is not a penalty
+or a limit on remedies. This license imposes no predetermined fine.
+
+The Editor is provided as is, without promises of error-free operation or
+fitness for any particular purpose, to the extent permitted by law. Nothing
+excludes or limits mandatory consumer rights or liability for fraud, death
+or personal injury caused by negligence, or any other liability that cannot
+lawfully be limited.
+
+The law of England and Wales governs this license. The courts of England
+and Wales have non-exclusive jurisdiction. Mandatory local protections,
+including consumer protections and rights to use other competent courts,
+remain unaffected. This clause does not displace laws that must govern
+copyright infringement in the territory concerned. If the texts differ,
+the English version controls to the extent permitted by law.
