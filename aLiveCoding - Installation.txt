@@ -1,0 +1,63 @@
+﻿BpCD 0.21.1  |  aLiveCoding  |  Windows x64
+=============================================================================
+
+INSTALLING aLiveCoding IN BpCD
+
+The pack enables real-time, two-way synchronization between the Blueprint
+graph and a separate source code editor window.
+
+1. Download the pack
+
+   Open the Tools for BpCD releases page
+   https://github.com/DmitriyDjmukhadze/Tools_For_BpCD/releases
+
+   Under Assets, choose BpCD-aLiveCoding-0.20.0-win-x64.zip.
+   This package is compatible with BpCD 0.21.1.
+   The Source code archive contains repository files only.
+
+2. Extract the entire pack next to BpCD.exe
+
+   Close BpCD. Find the folder you launch BpCD.exe from.
+   Open the ZIP and copy the Tools folder into that folder.
+   Allow Windows to merge folders with the same names.
+
+   If the app is in C:\BpCD, check for these files
+
+   C:\BpCD\BpCD.exe
+   C:\BpCD\Tools\aLiveCoding\tool.json
+   C:\BpCD\Tools\aLiveCoding\live.js
+   C:\BpCD\Tools\aLiveCoding\live.css
+
+   If you see Tools\Tools\aLiveCoding, the pack is one level too deep.
+   Go back to the folder containing BpCD.exe and extract the Tools
+   folder from the ZIP there.
+
+3. Enable aLiveCoding
+
+   Start BpCD and open a supported source file or project.
+   Open Tools → aLiveCoding.
+
+   A separate source code editor window should appear.
+   You can move it to another monitor or switch between the graph
+   and source code windows using Alt + Tab.
+
+4. Check the installation
+
+   Press Ctrl + O and open Examples\CS\Player\Player.cs.
+   Enable Tools → aLiveCoding.
+
+   Change health <= 30 to health <= 20 in the source code editor.
+   The corresponding Blueprint node should update automatically.
+
+   Change the value back to 30 in the Blueprint graph.
+   The source code should update automatically.
+
+   Ctrl + S saves a local draft.
+   Ctrl + B checks the changes and writes the source on success.
+   F4 switches focus between the graph and source code windows.
+
+If aLiveCoding is missing from the Tools menu, check that the complete
+aLiveCoding folder is located inside the Tools directory next to BpCD.exe.
+After making corrections, restart BpCD.
+
+The Rust language requires the separate Rust package.
