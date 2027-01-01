@@ -1,4 +1,4 @@
-﻿BpCD 0.19.0  |  Rust  |  Windows x64  |  EN
+﻿BpCD 0.19.0  |  Rust  |  Windows x64  
 =============================================================================
 
 INSTALLING RUST IN BpCD
